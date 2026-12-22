@@ -62,3 +62,4 @@ Learn the delta button first. It teaches you what the plugin is actually taking 
 oeksound Spiff is developed and sold by oeksound. Windows is a trademark of Microsoft Corporation. This page is an independent interview style write up and is not affiliated with oeksound.
 
 <!-- m:14c954c582 -->
+
